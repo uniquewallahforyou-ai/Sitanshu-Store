@@ -1,2 +1,2 @@
-# Sitanshu-Store
-It's store where you will found discounted and unique products, you can compare prices later. 
+# Sitanshu Store
+Static affiliate website for GitHub Pages. Add products in `products.js`.
